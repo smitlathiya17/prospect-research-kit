@@ -1,0 +1,9 @@
+# Keep real campaign data, browser exports and credentials out of Git.
+private/
+output/
+.env
+.env.*
+*.local.csv
+*.xlsx
+*.pdf
+.DS_Store
